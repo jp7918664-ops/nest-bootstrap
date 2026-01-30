@@ -1,0 +1,20 @@
+body{
+background-color: yellow;
+margin-top: 00px;
+color: black;
+}
+section{
+    background-color: turquoise;
+    color: beige;
+    border-radius: 20px;
+    margin-top : auto;
+    padding: 120px;
+    word-spacing: 30px;
+
+}
+#p1{
+    color: blue;
+}
+#p2{
+    color: crimson;
+}
